@@ -1,0 +1,25 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+form{
+    padding: 60px 10px 0 10px;
+    display: grid;
+    gap: 10px;
+    background-color: lig;
+}
+textarea{
+    resize: vertical;
+}
+nav > h3{
+    background-color: beige;
+    position: fixed;
+    width: 100%;
+    margin: 0;
+    font-size: 25px;
+    padding: 10px 0;
+    text-align: center;
+}
+#blog-post-container{
+    padding: 0 10px;
+}
