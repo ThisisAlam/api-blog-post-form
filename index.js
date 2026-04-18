@@ -1,5 +1,4 @@
 let postArray = []
-
 function renderPost(objArray){
     let html =''
     objArray.forEach((obj) => {
@@ -11,18 +10,15 @@ function renderPost(objArray){
     const blogPostContainer = document.getElementById('blog-post-container')
         blogPostContainer.innerHTML = html
 }
-
 fetch(' https://apis.scrimba.com/jsonplaceholder/posts')
     .then(response => response.json())
     .then(data => {
         postArray = data.slice(0,5)
         console.log(postArray)
         renderPost(postArray)
-    })
-    
+    })   
 const btn = document.getElementById('btn') 
 const form = document.getElementById('blog-form') 
-
 form.addEventListener('submit', (e) => {
     e.preventDefault()
     const title = document.getElementById('title-el').value
@@ -31,9 +27,7 @@ form.addEventListener('submit', (e) => {
         title: title,
         body: body
     }
-    console.log(formData)
     postArray.unshift(formData)
-    console.log(postArray)
     renderPost(postArray)
     document.getElementById('title-el').value = ''
     document.getElementById('body-el').value = ''
